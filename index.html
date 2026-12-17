@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soluciones Digitales y Soporte TI | Automatización, Web y Seguridad</title>
+  <meta name="description" content="Bots de WhatsApp, landing pages listas para vender, catálogos digitales, correos corporativos y mantenimiento y seguridad de sistemas." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              500: '#10b981',
+              600: '#059669',
+              950: '#022c22'
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500 selection:text-slate-950">
+
+  <!-- Barra de navegación -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="#" class="flex items-center gap-2.5 font-bold tracking-tight text-white">
+        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-500 text-slate-950">
+          <i data-lucide="cpu" class="h-5 w-5"></i>
+        </span>
+        <span>Tecno<span class="text-emerald-400">Soluciones</span></span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm text-slate-300 md:flex">
+        <a href="#servicios" class="hover:text-emerald-400 transition">Servicios</a>
+        <a href="#proceso" class="hover:text-emerald-400 transition">Cómo trabajamos</a>
+        <a href="#cotizar" class="hover:text-emerald-400 transition">Cotizar</a>
+      </nav>
+
+      <a
+        href="#cotizar"
+        class="inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+      >
+        <i data-lucide="message-circle" class="h-4 w-4"></i>
+        <span>Pedir propuesta</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden border-b border-slate-800/70 py-16 sm:py-24">
+    <div class="pointer-events-none absolute -top-32 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-emerald-500/15 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-300">
+          <i data-lucide="zap" class="h-3.5 w-3.5"></i>
+          Implementación rápida para negocios y emprendedores
+        </span>
+
+        <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          Automatiza tu atención, vende más y mantén tus sistemas seguros.
+        </h1>
+
+        <p class="mt-5 text-lg leading-relaxed text-slate-300">
+          Desarrollamos bots de WhatsApp, páginas web enfocadas en conversión, catálogos digitales,
+          correos corporativos y mantenimiento preventivo para que tu operación no se detenga.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a
+            href="#cotizar"
+            class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400"
+          >
+            <span>Solicitar cotización hoy</span>
+            <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+          <a
+            href="#servicios"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-6 py-3.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500"
+          >
+            <span>Ver servicios</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-wider text-emerald-400">Servicios</p>
+        <h2 class="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          Soluciones prácticas listas para operar
+        </h2>
+        <p class="mt-3 text-slate-400">
+          Elige una solución puntual o combina varios servicios para acelerar tus ventas y el orden interno.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- 1 -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-emerald-500/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <i data-lucide="bot" class="h-6 w-6"></i>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-white">Automatizaciones en WhatsApp</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+            Bots para atención 24/7, captura de clientes, flujos de venta y respuestas automáticas
+            integradas a tus procesos.
+          </p>
+          <button
+            type="button"
+            data-select-service="Automatización y bot de WhatsApp"
+            class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300"
+          >
+            <span>Cotizar este servicio</span>
+            <i data-lucide="chevron-right" class="h-4 w-4"></i>
+          </button>
+        </article>
+
+        <!-- 2 -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-emerald-500/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <i data-lucide="layout" class="h-6 w-6"></i>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-white">Páginas Web y Landing Pages</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+            Sitios rápidos, adaptables a móviles y orientados a convertir visitas en mensajes,
+            reservas o ventas directas.
+          </p>
+          <button
+            type="button"
+            data-select-service="Página web / Landing page de ventas"
+            class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300"
+          >
+            <span>Cotizar este servicio</span>
+            <i data-lucide="chevron-right" class="h-4 w-4"></i>
+          </button>
+        </article>
+
+        <!-- 3 -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-emerald-500/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <i data-lucide="shopping-bag" class="h-6 w-6"></i>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-white">Catálogos Digitales</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+            Presenta tus productos o servicios con precios, categorías y pedido directo por WhatsApp
+            sin comisiones por venta.
+          </p>
+          <button
+            type="button"
+            data-select-service="Catálogo digital interactivo"
+            class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300"
+          >
+            <span>Cotizar este servicio</span>
+            <i data-lucide="chevron-right" class="h-4 w-4"></i>
+          </button>
+        </article>
+
+        <!-- 4 -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-emerald-500/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <i data-lucide="mail-check" class="h-6 w-6"></i>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-white">Correos Corporativos</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+            Configuración profesional con tu dominio (ej. ventas@tunegocio.com), registros SPF/DKIM/DMARC
+            y sincronización en equipos y móviles.
+          </p>
+          <button
+            type="button"
+            data-select-service="Configuración de correos corporativos"
+            class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300"
+          >
+            <span>Cotizar este servicio</span>
+            <i data-lucide="chevron-right" class="h-4 w-4"></i>
+          </button>
+        </article>
+
+        <!-- 5 -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-emerald-500/50 sm:col-span-2 lg:col-span-2">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <i data-lucide="shield-check" class="h-6 w-6"></i>
+          </div>
+          <h3 class="mt-5 text-xl font-bold text-white">Mantenimiento y Seguridad de Sistemas</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+            Optimización de rendimiento, respaldo de información, limpieza y endurecimiento de seguridad
+            para prevenir caídas, accesos no autorizados y pérdida de datos.
+          </p>
+          <button
+            type="button"
+            data-select-service="Mantenimiento y seguridad de sistemas"
+            class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300"
+          >
+            <span>Cotizar este servicio</span>
+            <i data-lucide="chevron-right" class="h-4 w-4"></i>
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section id="proceso" class="border-y border-slate-800/70 bg-slate-900/40 py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 class="text-2xl font-bold text-white sm:text-3xl">Cómo trabajamos</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Paso 01</span>
+          <h3 class="mt-2 font-bold text-white">Diagnóstico rápido</h3>
+          <p class="mt-1.5 text-sm text-slate-400">Revisamos qué necesita tu negocio y definimos el alcance exacto sin rodeos.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Paso 02</span>
+          <h3 class="mt-2 font-bold text-white">Implementación ágil</h3>
+          <p class="mt-1.5 text-sm text-slate-400">Configuramos y probamos todo con entregas claras en pocos días.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Paso 03</span>
+          <h3 class="mt-2 font-bold text-white">Puesta en marcha y soporte</h3>
+          <p class="mt-1.5 text-sm text-slate-400">Dejamos tu solución operando y lista para recibir clientes o trabajar seguro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de cotización vía WhatsApp -->
+  <section id="cotizar" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6">
+      <div class="rounded-2xl border border-slate-800 bg-slate-900 p-6 sm:p-10">
+        <h2 class="text-2xl font-bold text-white sm:text-3xl">Solicita tu propuesta por WhatsApp</h2>
+        <p class="mt-2 text-sm text-slate-400">
+          Completa los datos y se abrirá un mensaje listo para enviar con el detalle de lo que necesitas.
+        </p>
+
+        <form id="quoteForm" class="mt-6 space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="clientName" class="block text-sm font-medium text-slate-300">Tu nombre</label>
+              <input
+                id="clientName"
+                type="text"
+                required
+                placeholder="Ej. Carlos Mendoza"
+                class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none"
+              />
+            </div>
+            <div>
+              <label for="businessName" class="block text-sm font-medium text-slate-300">Negocio o empresa</label>
+              <input
+                id="businessName"
+                type="text"
+                placeholder="Ej. Tienda Norte"
+                class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="serviceSelect" class="block text-sm font-medium text-slate-300">Servicio de interés</label>
+            <select
+              id="serviceSelect"
+              class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white focus:border-emerald-500 focus:outline-none"
+            >
+              <option value="Automatización y bot de WhatsApp">Automatización y bot de WhatsApp</option>
+              <option value="Página web / Landing page de ventas">Página web / Landing page de ventas</option>
+              <option value="Catálogo digital interactivo">Catálogo digital interactivo</option>
+              <option value="Configuración de correos corporativos">Configuración de correos corporativos</option>
+              <option value="Mantenimiento y seguridad de sistemas">Mantenimiento y seguridad de sistemas</option>
+              <option value="Paquete combinado de varios servicios">Paquete combinado de varios servicios</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="detailsInput" class="block text-sm font-medium text-slate-300">¿Qué objetivo tienes o qué problema quieres resolver?</label>
+            <textarea
+              id="detailsInput"
+              rows="3"
+              placeholder="Cuéntame brevemente qué necesitas y para cuándo..."
+              class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 px-6 py-3.5 text-sm font-bold text-slate-950 transition hover:bg-emerald-400 sm:w-auto"
+          >
+            <i data-lucide="send" class="h-4 w-4"></i>
+            <span>Enviar consulta por WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+    <div class="mx-auto max-w-6xl px-4">
+      © <span id="year"></span> TecnoSoluciones · Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const WHATSAPP_NUMBER = '51999999999'; // Reemplaza con tu número (código de país + número)
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const serviceSelect = document.getElementById('serviceSelect');
+    const quoteForm = document.getElementById('quoteForm');
+
+    document.querySelectorAll('[data-select-service]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.getAttribute('data-select-service');
+        if (chosen) {
+          serviceSelect.value = chosen;
+        }
+        document.getElementById('cotizar').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const business = document.getElementById('businessName').value.trim();
+      const service = serviceSelect.value;
+      const details = document.getElementById('detailsInput').value.trim();
+
+      const lines = [
+        'Hola, me gustaría solicitar una cotización:',
+        `• Nombre: ${name}`,
+        business ? `• Negocio: ${business}` : null,
+        `• Servicio: ${service}`,
+        details ? `• Detalles: ${details}` : null
+      ].filter(Boolean);
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
